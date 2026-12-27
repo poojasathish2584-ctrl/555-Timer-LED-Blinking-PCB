@@ -1,0 +1,9 @@
+Reference,Component,Value / part,Footprint in current PCB
+U1,555 timer IC,NE555P,Package_DIP:DIP-8_W7.62mm
+R1,Resistor,1 kΩ,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+R2,Resistor,68 kΩ,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+R3,Resistor,330 Ω,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+C1,Timing capacitor,10 µF,Capacitor_THT:CP_Radial_D5.0mm_P2.00mm
+C2,Ceramic capacitor,10 nF,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm
+D1,LED,5 mm,LED_THT:LED_D5.0mm
+J1,2-pin terminal block,5.08 mm pitch,TerminalBlock_CUI:TerminalBlock_CUI_TB007-508-02_1x02_P5.08mm_Horizontal
